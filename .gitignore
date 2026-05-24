@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.wrangler/
+.dev.vars
+.env
+*.log
+.DS_Store
+.pm2/
+pids/
+logs/
+*.bak
+*.tar.gz
+
+# Build outputs
+.cache/
